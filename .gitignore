@@ -1,0 +1,33 @@
+# Python
+**/__pycache__/
+*.py[cod]
+**/.venv/
+**/venv/
+
+# Environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# ChromaDB
+backend/chroma_db/
+
+# Temporary uploads
+backend/temp_uploads/
+
+# Frontend dependencies
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+
+# Build files
+frontend/*.tsbuildinfo
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db

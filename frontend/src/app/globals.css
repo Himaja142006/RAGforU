@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --background: #080b12;
+  --foreground: #f4f5fa;
+  --teal: #20c9c3;
+  --lavender: #a78bfa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background-color: var(--background);
+  background-image:
+    radial-gradient(
+      ellipse at top left,
+      rgba(32, 201, 195, 0.18),
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at top right,
+      rgba(167, 139, 250, 0.18),
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at bottom left,
+      rgba(167, 139, 250, 0.16),
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at bottom right,
+      rgba(32, 201, 195, 0.16),
+      transparent 40%
+    );
+
+  background-attachment: fixed;
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: rgba(32, 201, 195, 0.3);
+  color: white;
+}

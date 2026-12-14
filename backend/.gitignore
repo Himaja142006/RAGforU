@@ -1,0 +1,25 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Temporary uploaded documents
+temp_uploads/*
+!temp_uploads/.gitkeep
+
+# ChromaDB local storage
+chroma_db/
+
+# IDE files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
